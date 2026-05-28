@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>04 / Editor — Tabs + Split View</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+
+  <div class="titlebar">
+    <div class="brand"><span class="brand-mark"></span><span>영어비서 — 세화고1학년 2026-1중간</span></div>
+    <div class="menu">
+      <span>파일</span><span>편집</span><span>보기</span><span>컨텐츠</span><span>실행</span><span>도움말</span>
+    </div>
+    <div class="right">
+      <span class="point-chip">PT 11,720</span>
+      <span>황성진 ⌄</span>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <div class="actbar">
+      <div class="act active">📁</div>
+      <div class="act">🔍</div>
+      <div class="act">✨</div>
+      <div class="act">🛒<span class="badge">N</span></div>
+      <div class="act">👨‍🎓</div>
+      <div class="spacer"></div>
+      <div class="act">⚙️</div>
+    </div>
+
+    <div class="sidebar" style="width: 240px;">
+      <div class="sb-header">
+        <span>탐색기</span>
+        <div class="actions"><span>＋</span><span>↻</span></div>
+      </div>
+      <div class="sb-section">
+        <div class="sb-section-header"><span class="caret">▼</span>열린 편집기 (4)</div>
+        <div class="sb-body">
+          <div class="tree">
+            <div class="tree-row"><span class="ico">📑</span><span class="label">기출_2024-1중간.pdf</span></div>
+            <div class="tree-row selected"><span class="ico">📝</span><span class="label">동형모의고사_1차.hwpx</span></div>
+            <div class="tree-row"><span class="ico">📑</span><span class="label">지문분석지_Lesson3.hwpx</span></div>
+            <div class="tree-row"><span class="ico">📚</span><span class="label">워크북_W1.hwpx</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="sb-section">
+        <div class="sb-section-header"><span class="caret">▼</span>세화고1학년 2026-1중간</div>
+        <div class="sb-body">
+          <div class="tree">
+            <div class="tree-row l1"><span class="ico">📁</span><span class="label">참고자료</span></div>
+            <div class="tree-row l2"><span class="ico">📑</span><span class="label">기출_2024-1중간.pdf</span></div>
+            <div class="tree-row l1"><span class="ico">📝</span><span class="label">동형모의고사_1차.hwpx</span></div>
+            <div class="tree-row l1"><span class="ico">📝</span><span class="label">동형모의고사_2차.hwpx</span></div>
+            <div class="tree-row l1"><span class="ico">📑</span><span class="label">지문분석지_Lesson3.hwpx</span></div>
+            <div class="tree-row l1"><span class="ico">📚</span><span class="label">워크북_W1.hwpx</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor">
+      <div class="tabs">
+        <div class="tab">
+          <span class="tab-ico">📑</span>
+          <span>기출_2024-1중간.pdf</span>
+          <span class="tab-close">✕</span>
+        </div>
+        <div class="tab active">
+          <span class="tab-ico">📝</span>
+          <span>동형모의고사_1차.hwpx</span>
+          <span class="dot"></span>
+          <span class="tab-close">✕</span>
+        </div>
+        <div class="tab">
+          <span class="tab-ico">📑</span>
+          <span>지문분석지_Lesson3.hwpx</span>
+          <span class="tab-close">✕</span>
+        </div>
+        <div class="tab">
+          <span class="tab-ico">📚</span>
+          <span>워크북_W1.hwpx</span>
+          <span class="tab-close">✕</span>
+        </div>
+        <div style="margin-left: auto; display: flex; align-items: center; padding: 0 12px; gap: 12px; color: var(--text-secondary); font-size: 11px;">
+          <span title="분할 모드: 좌우" style="color: var(--accent);">⫼ Split</span>
+          <span title="WYSIWYG / Source 전환">👁 Preview</span>
+          <span title="더보기">⋯</span>
+        </div>
+      </div>
+
+      <!-- Split view: Original vs Generated -->
+      <div class="split">
+        <div class="split-pane">
+          <div class="split-pane-header">
+            📑 원본 — 기출_2024-1중간.pdf <span class="muted">(읽기 전용)</span>
+          </div>
+          <div class="editor-content" style="background: #2a2a2b;">
+            <div class="preview-paper" style="max-width: 100%;">
+              <h1 style="font-size:14px;">2024학년도 1학기 중간고사</h1>
+              <div class="meta-row" style="font-size:10px;">
+                <span>제 1교시 / 영어</span>
+                <span>과목코드: 03</span>
+                <span>2024년 4월 24일</span>
+              </div>
+              <p style="margin-top:10px; font-size:11px;"><span class="qno">1.</span> 다음 글의 목적으로 가장 적절한 것은?</p>
+              <p style="font-size:10px; color:#555;">
+                Just as we shouldn't let others do our thinking, we can't depend on others to be creative
+                for us. Everyone is capable, and it's everyone's responsibility to contribute through
+                participation and support…
+              </p>
+              <span class="choice" style="font-size:10px;">① importance of early economic education</span>
+              <span class="choice" style="font-size:10px;">② role of cultures to promote literacy</span>
+              <span class="choice" style="font-size:10px;">③ usefulness of online education for elementary</span>
+              <span class="choice" style="font-size:10px;">④ necessity of contacts between different cultures</span>
+              <span class="choice" style="font-size:10px;">⑤ effect of cultural background on global markets</span>
+
+              <p style="margin-top:14px; font-size:11px;"><span class="qno">2.</span> 다음 글의 주제로 가장 적절한 것은?</p>
+              <p style="font-size:10px; color:#555;">
+                Many students lack the life experiences to imagine that people in other cultures live,
+                behave, and believe differently. Online collaborations create authentic ways for
+                students to learn about places they have never experienced…
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-pane">
+          <div class="split-pane-header">
+            📝 생성본 — 동형모의고사_1차.hwpx · <span style="color: var(--ok);">● 자동저장됨</span>
+            <span style="margin-left:auto;" class="muted">5분 전 생성 · Claude Sonnet 4.6</span>
+          </div>
+          <div class="editor-content">
+            <div class="preview-paper" style="max-width: 100%;">
+              <h1 style="font-size:14px;">2026학년도 1학기 중간고사 대비 동형모의 (1차)</h1>
+              <div class="meta-row" style="font-size:10px;">
+                <span>세화고 1학년</span>
+                <span>총 30문항 / 70분</span>
+                <span>출제: 영어비서 · 황성진</span>
+              </div>
+              <p style="margin-top:10px; font-size:11px;"><span class="qno">1.</span> 다음 글의 목적으로 가장 적절한 것은?</p>
+              <p style="font-size:10px; color:#555;">
+                Dear Principal Jones, I hope this message finds you well. As student council president,
+                I am reaching out to discuss an important matter regarding our school library's
+                <span class="lint-info">current operating hours</span>…
+              </p>
+              <span class="choice" style="font-size:10px;">① 도서관 이용 규칙 변경 안내</span>
+              <span class="choice" style="font-size:10px;">② 도서관 <span class="lint-warn">운영 시간 연장</span> 요청</span>
+              <span class="choice" style="font-size:10px;">③ 학생회 활동 보고</span>
+              <span class="choice" style="font-size:10px;">④ 시험 기간 자율학습실 개방</span>
+              <span class="choice" style="font-size:10px;">⑤ 도서 기증 캠페인 협조</span>
+
+              <p style="margin-top:14px; font-size:11px;"><span class="qno">2.</span> 다음 글의 주제로 가장 적절한 것은?</p>
+              <p style="font-size:10px; color:#555;">
+                Many students <span class="lint-error">lakc</span> the life experiences to imagine that
+                people in other cultures live, behave, and believe differently…
+              </p>
+              <span class="choice" style="font-size:10px;">① 온라인 협업의 한계점</span>
+              <span class="choice" style="font-size:10px;">② 문화 간 이해를 돕는 온라인 협업의 가치</span>
+              <span class="choice" style="font-size:10px;">③ 해외 유학의 필요성</span>
+              <span class="choice" style="font-size:10px;">④ 학교 교육 과정의 다양화</span>
+              <span class="choice" style="font-size:10px;">⑤ 영어 회화 능력 향상의 비결</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="statusbar">
+    <div class="sb-item">📂 세화고1학년 2026-1중간</div>
+    <div class="sb-item">📝 동형모의고사_1차.hwpx</div>
+    <div class="sb-item">⫼ 분할: 좌우</div>
+    <div class="sb-item">⚠ 1 오타 · 1 검토 필요</div>
+    <div class="right">
+      <div class="sb-item">🤖 Claude Sonnet 4.6</div>
+      <div class="sb-item">💎 PT 11,720</div>
+      <div class="sb-item">자동저장 ✓</div>
+      <div class="sb-item">출력: hwpx</div>
+      <div class="sb-item">Ln 14, Col 23</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

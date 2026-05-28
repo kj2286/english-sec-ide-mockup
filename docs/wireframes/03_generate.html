@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>03 / Generate — 동형모의고사 마법사</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+
+  <div class="titlebar">
+    <div class="brand"><span class="brand-mark"></span><span>영어비서 — 세화고1학년 2026-1중간</span></div>
+    <div class="menu">
+      <span>파일</span><span>편집</span><span>보기</span><span>컨텐츠</span><span>실행</span><span>도움말</span>
+    </div>
+    <div class="right">
+      <span class="point-chip">PT 12,400</span>
+      <span>황성진 ⌄</span>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <div class="actbar">
+      <div class="act">📁</div>
+      <div class="act">🔍</div>
+      <div class="act active" title="컨텐츠 생성 (Ctrl+Shift+G)">✨</div>
+      <div class="act">🛒<span class="badge">N</span></div>
+      <div class="act">👨‍🎓</div>
+      <div class="spacer"></div>
+      <div class="act">⚙️</div>
+    </div>
+
+    <div class="sidebar">
+      <div class="sb-header"><span>컨텐츠 생성</span></div>
+      <div class="sb-section">
+        <div class="sb-section-header"><span class="caret">▼</span>새 컨텐츠</div>
+        <div class="sb-body">
+          <div class="gen-list">
+            <div class="gen-card" style="border-color: var(--accent); background: var(--bg-card-hover);">
+              <div class="gc-title"><span class="num">01</span>📝 동형모의고사</div>
+              <div class="gc-sub">기출문제 분석 → 변형 모의고사 생성. 직전 보충용 핵심.</div>
+            </div>
+            <div class="gen-card">
+              <div class="gc-title"><span class="num">02</span>📑 지문분석지</div>
+              <div class="gc-sub">진도 수업용 본교재 지문 분석. 가장 처음 필요한 컨텐츠.</div>
+            </div>
+            <div class="gen-card">
+              <div class="gc-title"><span class="num">03</span>📚 워크북 / 주간지</div>
+              <div class="gc-sub">과제용. 개념·어법·서술·연습 통합 구성.</div>
+            </div>
+            <div class="gen-card">
+              <div class="gc-title"><span class="num">04</span>🔤 어휘 컨텐츠</div>
+              <div class="gc-sub">단어장 + 간단 테스트. 별도 어휘장 또는 워크북 삽입용.</div>
+            </div>
+            <div class="gen-card">
+              <div class="gc-title"><span class="num">05</span>📕 미니북</div>
+              <div class="gc-sub">A5 휴대용 핵심정리. 학생 반응 최고, 홍보용으로도 활용.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-section">
+        <div class="sb-section-header"><span class="caret">▼</span>최근 생성</div>
+        <div class="sb-body">
+          <div class="tree">
+            <div class="tree-row l1"><span class="ico">📝</span><span class="label">동형모의 1차 (세화고1)</span></div>
+            <div class="tree-row l1"><span class="ico">📚</span><span class="label">워크북 W1 (세화고1)</span></div>
+            <div class="tree-row l1"><span class="ico">📕</span><span class="label">미니북 (서울고2)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor">
+      <div class="tabs">
+        <div class="tab active">
+          <span class="tab-ico">✨</span>
+          <span>새 동형모의고사 — 마법사</span>
+          <span class="dot"></span>
+          <span class="tab-close">✕</span>
+        </div>
+      </div>
+
+      <div class="wizard">
+
+        <div class="wizard-steps">
+          <div class="wizard-step done">
+            <span class="num">✓</span>
+            <div><div class="step-title">프로젝트</div><div class="step-sub">세화고1 26-1중간</div></div>
+          </div>
+          <div class="wizard-step done">
+            <span class="num">✓</span>
+            <div><div class="step-title">기출문제</div><div class="step-sub">2024-1중간 선택</div></div>
+          </div>
+          <div class="wizard-step done">
+            <span class="num">✓</span>
+            <div><div class="step-title">분석 리포트</div><div class="step-sub">유형 6 / 출제경향 분석</div></div>
+          </div>
+          <div class="wizard-step active">
+            <span class="num">4</span>
+            <div><div class="step-title">출제범위</div><div class="step-sub">설정 중…</div></div>
+          </div>
+          <div class="wizard-step">
+            <span class="num">5</span>
+            <div><div class="step-title">해설 · 포맷 · 디자인</div><div class="step-sub">Preset 선택</div></div>
+          </div>
+          <div class="wizard-step">
+            <span class="num">6</span>
+            <div><div class="step-title">저장 / 인쇄</div><div class="step-sub">hwpx 출력</div></div>
+          </div>
+        </div>
+
+        <div class="wizard-body">
+          <div class="wizard-form">
+            <h2>④ 출제범위 선택 / 업로드</h2>
+            <p class="sub">프로젝트의 시험범위가 기본값으로 채워져 있어요. 빠진 자료가 있으면 직접 업로드하세요.</p>
+
+            <div class="field">
+              <label>교과서</label>
+              <select>
+                <option>NE능률 2026 고등영어 (김성곤) — Lesson 1~3</option>
+                <option>YBM 2026 고등영어 (한상호) — Lesson 1~3</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>부교재</label>
+              <select>
+                <option>리딩부스터 2024 고1 모의고사 1~15강</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>모의고사 (회사 DB)</label>
+              <div class="toggle-row" style="flex-wrap:wrap;">
+                <span class="chip active">2024-3월 (고1)</span>
+                <span class="chip active">2024-6월 (고1)</span>
+                <span class="chip">2025-3월 (고1)</span>
+                <span class="chip">+ 추가</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>학교 프린트물 (직접 업로드)</label>
+              <div style="border: 1px dashed var(--border-strong); padding: 24px; border-radius: 6px;
+                          text-align: center; color: var(--text-secondary); font-size: 12px;">
+                📥 PDF / HWPX / TXT 파일을 여기에 드롭<br/>
+                <span class="muted">또는 파일 선택…</span>
+              </div>
+              <div style="margin-top: 8px; font-size: 11px; color: var(--text-muted);">
+                ✓ 학교프린트물.pdf (1.2MB) — 분석 대기
+              </div>
+            </div>
+
+            <div class="field">
+              <label>제외 항목 (선택)</label>
+              <div class="toggle-row">
+                <span class="chip">서술형 제외</span>
+                <span class="chip">듣기 제외</span>
+                <span class="chip active">어휘 단순문제 제외</span>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:8px; margin-top: 24px;">
+              <button class="btn btn-ghost">← 이전</button>
+              <button class="btn btn-primary" style="flex:1;">다음: 해설 · 포맷 · 디자인 →</button>
+            </div>
+            <div style="margin-top: 12px; font-size: 11px; color: var(--text-muted);">
+              💎 생성 예상 포인트: <b style="color:var(--accent)">680 PT</b> · 모델: Claude Sonnet 4.6
+            </div>
+          </div>
+
+          <div class="wizard-preview">
+            <div class="pv-label">📄 실시간 프리뷰 — 1페이지</div>
+            <div class="preview-paper" style="max-width: 100%;">
+              <h1>2026학년도 1학기 중간고사 대비 동형 모의고사 (1차)</h1>
+              <div class="meta-row">
+                <span>세화고등학교 1학년</span>
+                <span>총 30문항 / 70분</span>
+              </div>
+              <p style="margin-top:10px;"><span class="qno">1.</span> 다음 글의 목적으로 가장 적절한 것은?</p>
+              <p style="font-size:11px; color:#555;">
+                Dear Principal Jones, I hope this message finds you well. As student council president,
+                I am reaching out to discuss an important matter regarding our school library's current
+                operating hours…
+              </p>
+              <span class="choice">① 도서관 이용 규칙 변경 안내</span>
+              <span class="choice">② 도서관 운영 시간 연장 요청</span>
+              <span class="choice">③ 학생회 활동 보고</span>
+              <span class="choice">④ 시험 기간 자율학습실 개방</span>
+              <span class="choice">⑤ 도서 기증 캠페인 협조</span>
+
+              <p style="margin-top:12px;"><span class="qno">2.</span> 다음 글의 주제로 가장 적절한 것은?</p>
+              <p style="font-size:11px; color:#555;">
+                Many students lack the life experiences to imagine that people in other cultures live,
+                behave, and believe differently. Online collaborations create authentic ways for
+                students to learn about places they have never experienced…
+              </p>
+              <span class="choice">① 온라인 협업의 한계점</span>
+              <span class="choice">② 문화 간 이해를 돕는 온라인 협업의 가치</span>
+              <span class="choice">③ 해외 유학의 필요성</span>
+              <span class="choice">④ 학교 교육 과정의 다양화</span>
+              <span class="choice">⑤ 영어 회화 능력 향상의 비결</span>
+            </div>
+            <div class="pv-label" style="margin-top:14px;">전체 페이지: 1 / 12</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="statusbar">
+    <div class="sb-item">📂 세화고1학년 2026-1중간</div>
+    <div class="sb-item">✨ 마법사: 동형모의고사 (4/6)</div>
+    <div class="right">
+      <div class="sb-item">🤖 AI: Claude Sonnet 4.6</div>
+      <div class="sb-item">💎 PT 12,400 (-680 예상)</div>
+      <div class="sb-item">자동저장 ✓</div>
+      <div class="sb-item">출력: hwpx</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

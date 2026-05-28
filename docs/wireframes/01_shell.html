@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>01 / Shell — Welcome</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- Title Bar -->
+  <div class="titlebar">
+    <div class="brand"><span class="brand-mark"></span><span>영어비서</span></div>
+    <div class="menu">
+      <span>파일</span><span>편집</span><span>보기</span><span>컨텐츠</span><span>실행</span><span>도움말</span>
+    </div>
+    <div class="right">
+      <span>🇰🇷 한국어</span>
+      <span class="point-chip">PT 12,400</span>
+      <span>황성진 ⌄</span>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <!-- Activity Bar -->
+    <div class="actbar">
+      <div class="act"        title="탐색기 (Ctrl+Shift+E)">📁</div>
+      <div class="act"        title="검색 (Ctrl+Shift+F)">🔍</div>
+      <div class="act"        title="컨텐츠 생성 (Ctrl+Shift+G)">✨</div>
+      <div class="act"        title="컨텐츠 마켓 (Ctrl+Shift+M)">🛒<span class="badge">N</span></div>
+      <div class="act"        title="학생 관리 (Ctrl+Shift+L)">👨‍🎓</div>
+      <div class="spacer"></div>
+      <div class="act"        title="설정 (Ctrl+,)">⚙️</div>
+    </div>
+
+    <!-- Side Bar (empty / closed) -->
+    <div class="sidebar" style="width: 220px;">
+      <div class="sb-header"><span>시작</span></div>
+      <div class="sb-body" style="padding: 12px 16px;">
+        <div style="color: var(--text-secondary); font-size: 12px; line-height: 1.7;">
+          좌측 아이콘을 클릭하거나 <span class="kbd">Ctrl+Shift+P</span> 로
+          명령 팔레트를 열어 시작하세요.
+        </div>
+        <div class="spacer-h"></div>
+        <div style="color: var(--text-muted); font-size: 11px;">최근 작업</div>
+        <div class="tree" style="margin-top: 6px;">
+          <div class="tree-row l1"><span class="ico">📂</span><span class="label">세화고1학년 2026-1중간</span></div>
+          <div class="tree-row l1"><span class="ico">📂</span><span class="label">세화고2학년 2026-1중간</span></div>
+          <div class="tree-row l1"><span class="ico">📂</span><span class="label">서울고2학년 2026-1중간</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Work Area: Welcome screen -->
+    <div class="work-area" style="overflow:auto;">
+      <div class="welcome">
+        <h1>영어비서에 오신 것을 환영합니다</h1>
+        <p class="tagline">Trusted Quality, Ready to Hand out — 영어강사 시험 대응 워크플로우 OS</p>
+
+        <div class="cols">
+          <div>
+            <h2>시작하기</h2>
+            <div class="item">📂 <span>새 프로젝트 만들기</span> <span class="kbd">Ctrl+N</span></div>
+            <div class="item">📥 <span>참고자료 업로드 (PDF/HWPX/TXT)</span> <span class="kbd">Ctrl+U</span></div>
+            <div class="item">🎨 <span>디자인 샘플로 Preset 만들기</span> <span class="meta">Ver 1.0</span></div>
+            <div class="item">📖 <span>튜토리얼 보기</span> <span class="kbd">F1</span></div>
+
+            <div class="spacer-h"></div>
+            <h2>최근 프로젝트</h2>
+            <div class="item">📂 <span>세화고1학년 2026-1중간</span> <span class="meta">2시간 전</span></div>
+            <div class="item">📂 <span>세화고2학년 2026-1중간</span> <span class="meta">어제</span></div>
+            <div class="item">📂 <span>서울고2학년 2026-1중간</span> <span class="meta">3일 전</span></div>
+          </div>
+
+          <div>
+            <h2>컨텐츠 빠른 생성</h2>
+            <div class="quick-grid">
+              <div class="quick"><div class="qtitle">📝 ① 동형모의고사</div><div class="qsub">기출문제 기반 변형 모의고사</div></div>
+              <div class="quick"><div class="qtitle">📑 ② 지문분석지</div><div class="qsub">본교재 지문 분석</div></div>
+              <div class="quick"><div class="qtitle">📚 ③ 워크북/주간지</div><div class="qsub">과제용 통합 워크북</div></div>
+              <div class="quick"><div class="qtitle">🔤 ④ 어휘 컨텐츠</div><div class="qsub">단어장 + 테스트</div></div>
+              <div class="quick"><div class="qtitle">📕 ⑤ 미니북</div><div class="qsub">A5 휴대용 핵심정리</div></div>
+              <div class="quick" style="opacity: 0.5;"><div class="qtitle">🛒 컨텐츠 마켓</div><div class="qsub">Ver 1.0 출시 후</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Status Bar -->
+  <div class="statusbar">
+    <div class="sb-item">📂 워크스페이스: 황성진</div>
+    <div class="sb-item">프로젝트 없음</div>
+    <div class="right">
+      <div class="sb-item">🤖 AI: Claude Sonnet 4.6</div>
+      <div class="sb-item">💎 PT 12,400</div>
+      <div class="sb-item">자동저장 ✓</div>
+      <div class="sb-item">UTF-8</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

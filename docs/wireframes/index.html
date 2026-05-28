@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>영어비서 IDE Wireframes — Hub</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+
+  <div class="titlebar">
+    <div class="brand"><span class="brand-mark"></span><span>영어비서 — IDE Wireframes v0.1</span></div>
+    <div class="menu">
+      <span>파일</span><span>편집</span><span>보기</span><span>도움말</span>
+    </div>
+    <div class="right">
+      <span>🇰🇷 한국어</span>
+      <span class="point-chip">PT 12,400</span>
+      <span>황성진 ⌄</span>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="actbar">
+      <div class="act">📁</div>
+      <div class="act">🔍</div>
+      <div class="act">✨</div>
+      <div class="act">🛒</div>
+      <div class="act">👨‍🎓</div>
+      <div class="spacer"></div>
+      <div class="act">⚙️</div>
+    </div>
+
+    <div class="work-area" style="overflow:auto;">
+      <div class="hub">
+        <h1>영어비서 IDE-Style 와이어프레임</h1>
+        <p class="sub">
+          개발계획서 v0.1 §11 산출물 — Figma 임포트용 / React 셸 PoC 시드. 다크모드 기본, VS Code Dark+ 톤 + Postmath Red.
+        </p>
+
+        <div class="grid">
+          <a class="card" href="01_shell.html">
+            <div class="idx">01 / SHELL</div>
+            <h3>앱 셸 (Welcome Screen)</h3>
+            <p>Title Bar / Activity Bar / Side Bar 비활성 상태 / Welcome 화면 / Status Bar. 최초 진입 시 사용자가 보는 빈 상태.</p>
+          </a>
+          <a class="card" href="02_explorer.html">
+            <div class="idx">02 / EXPLORER</div>
+            <h3>Explorer — 프로젝트 트리</h3>
+            <p>학교/학년/회차/컨텐츠 단위 폴더 구조. 참고자료 + 5종 컨텐츠. 우클릭 컨텍스트 메뉴 자리.</p>
+          </a>
+          <a class="card" href="03_generate.html">
+            <div class="idx">03 / GENERATE</div>
+            <h3>컨텐츠 생성 — 동형모의고사 마법사</h3>
+            <p>Side Bar에 5종 카드. 메인은 6단계 마법사 + 라이브 프리뷰. PDF User Scenario를 단계 UI로 매핑.</p>
+          </a>
+          <a class="card" href="04_editor.html">
+            <div class="idx">04 / EDITOR</div>
+            <h3>Main Editor — Tabs + Split View</h3>
+            <p>여러 탭 열기 / 세로 분할 (좌: 원본 기출, 우: 생성된 동형). WYSIWYG 미리보기 모드.</p>
+          </a>
+          <a class="card" href="05_inspector.html">
+            <div class="idx">05 / INSPECTOR</div>
+            <h3>Inspector — 5탭 패널</h3>
+            <p>Properties / AI Chat / Validation / Preset / Outline. Validation 탭 활성화 + 인라인 Lint 표시.</p>
+          </a>
+          <a class="card" href="../개발계획서_초안.md" style="border-style:dashed;">
+            <div class="idx">DOC</div>
+            <h3>↩ 개발계획서 초안 (v0.1)</h3>
+            <p>본 와이어프레임이 시각화하는 12장짜리 개발계획서 마크다운으로 이동.</p>
+          </a>
+        </div>
+
+        <p class="sub" style="margin-top: 32px;">
+          ※ 본 와이어프레임은 정적 HTML로, 인터랙션은 없습니다. Figma에 임포트하거나 디자인 검수 자료로 활용하세요.
+          <br/>키보드: 각 카드 클릭으로 이동. 브라우저 뒤로가기로 복귀.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="statusbar">
+    <div class="sb-item">📁 영어비서 / wireframes</div>
+    <div class="sb-item">v0.1 draft</div>
+    <div class="right">
+      <div class="sb-item">2026-05-26</div>
+      <div class="sb-item">© Postmath</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
