@@ -30,7 +30,18 @@ export interface Project {
   tree: ContentNode[];
 }
 
-export type TabKind = 'welcome' | 'content' | 'wizard';
+export type TabKind =
+  | 'welcome'
+  | 'content'
+  | 'wizard'
+  | 'classList'
+  | 'roster'
+  | 'testList'
+  | 'testCreate'
+  | 'testDetail'
+  | 'reportList'
+  | 'reportPreview'
+  | 'sendList';
 
 export interface Tab {
   id: string;

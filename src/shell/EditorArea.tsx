@@ -1,6 +1,14 @@
 import { useWorkspace } from '../store';
 import { Welcome } from '../screens/Welcome';
 import { ContentPlaceholder } from '../screens/ContentPlaceholder';
+import { ClassList } from '../screens/ClassList';
+import { StudentRoster } from '../screens/StudentRoster';
+import { TestManagement } from '../screens/TestManagement';
+import { TestCreate } from '../screens/TestCreate';
+import { TestDetail } from '../screens/TestDetail';
+import { ReportGeneration } from '../screens/ReportGeneration';
+import { ReportPreview } from '../screens/ReportPreview';
+import { ReportSend } from '../screens/ReportSend';
 import { MockExamWizard }         from '../panels/generate/MockExam/Wizard';
 import { PassageAnalysisWizard }  from '../panels/generate/PassageAnalysis/Wizard';
 import { WorkbookWizard }         from '../panels/generate/Workbook/Wizard';
@@ -61,6 +69,14 @@ export function EditorArea() {
             {!active && <EmptyState />}
             {active?.kind === 'welcome' && <Welcome />}
             {active?.kind === 'content' && <ContentPlaceholder tab={active} />}
+            {active?.kind === 'classList' && <ClassList />}
+            {active?.kind === 'roster' && <StudentRoster tab={active} />}
+            {active?.kind === 'testList' && <TestManagement />}
+            {active?.kind === 'testCreate' && <TestCreate />}
+            {active?.kind === 'testDetail' && <TestDetail tab={active} />}
+            {active?.kind === 'reportList' && <ReportGeneration />}
+            {active?.kind === 'reportPreview' && <ReportPreview tab={active} />}
+            {active?.kind === 'sendList' && <ReportSend />}
           </div>
         )}
       </div>
