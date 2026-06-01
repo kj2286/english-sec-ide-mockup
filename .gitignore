@@ -1,0 +1,28 @@
+# dependencies & build artifacts
+node_modules
+dist
+.vite
+
+# logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor / tooling
+.vscode/
+.idea/
+*.swp
+.cursor/
+
+# project-local tooling state
+.omc/
+.claude/
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+.vercel
