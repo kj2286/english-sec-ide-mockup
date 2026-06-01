@@ -65,22 +65,35 @@ export function Wizard({ title, steps, preview, onFinish, estimate }: WizardProp
 
           <div className="wizard-actions">
             <button className="btn-ghost" onClick={goPrev} disabled={active === 0}>
-              ← 이전
+              <span className="mi size-18">arrow_back</span> 이전
             </button>
             <button className="btn-primary" onClick={goNext}>
-              {isLast ? '✨ 생성하기' : `다음: ${steps[active + 1]?.title} →`}
+              {isLast ? (
+                <>
+                  <span className="mi size-18 fill">auto_awesome</span> 생성하기
+                </>
+              ) : (
+                <>
+                  다음: {steps[active + 1]?.title}
+                  <span className="mi size-18">arrow_forward</span>
+                </>
+              )}
             </button>
           </div>
 
           {estimate && (
             <div className="wizard-meta">
-              💎 생성 예상 포인트: <b style={{ color: 'var(--accent)' }}>{estimate}</b> · 모델: Claude Sonnet 4.6
+              <span className="mi size-16 fill" style={{ color: 'var(--accent)' }}>diamond</span>
+              {' '}생성 예상 포인트: <b style={{ color: 'var(--accent)' }}>{estimate}</b> · 모델: Claude Sonnet 4.6
             </div>
           )}
         </div>
 
         <div className="wizard-preview">
-          <div className="pv-label">📄 실시간 프리뷰 — {current.title}</div>
+          <div className="pv-label">
+            <span className="mi size-16" style={{ verticalAlign: 'text-bottom' }}>description</span>
+            {' '}실시간 프리뷰 — {current.title}
+          </div>
           {preview ? preview(current.id, active) : <DefaultPreview />}
         </div>
       </div>

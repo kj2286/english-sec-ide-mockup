@@ -1,3 +1,4 @@
+import { AnimatePresence, MotionConfig } from 'framer-motion';
 import { useHotkeys } from 'react-hotkeys-hook';
 import { useWorkspace } from '../store';
 import { TitleBar } from './TitleBar';
@@ -25,16 +26,25 @@ export function AppShell() {
   useHotkeys('mod+shift+i', (e) => { e.preventDefault(); toggleInspector(); }, []);
 
   return (
-    <div className="app">
-      <TitleBar />
-      <div className="body">
-        <ActivityBar />
-        {activePanel && <SideBar />}
-        <EditorArea />
-        {inspectorOpen && <Inspector />}
+    <MotionConfig
+      transition={{ duration: 0.28, ease: [0.32, 0.72, 0, 1] as const }}
+      reducedMotion="user"
+    >
+      <div className="app">
+        <TitleBar />
+        <div className="body">
+          <ActivityBar />
+          <AnimatePresence initial={false}>
+            {activePanel && <SideBar key="sidebar" />}
+          </AnimatePresence>
+          <EditorArea />
+          <AnimatePresence initial={false}>
+            {inspectorOpen && <Inspector key="inspector" />}
+          </AnimatePresence>
+        </div>
+        <StatusBar />
+        <CommandPalette />
       </div>
-      <StatusBar />
-      <CommandPalette />
-    </div>
+    </MotionConfig>
   );
 }

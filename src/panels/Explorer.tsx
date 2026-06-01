@@ -3,6 +3,22 @@ import { useWorkspace } from '../store';
 import { mockProjects } from '../data/mockProjects';
 import type { ContentNode } from '../types';
 
+// Material icon mapping for content kinds
+const KIND_ICON: Record<string, string> = {
+  folder: 'folder',
+  folderOpen: 'folder_open',
+  mockExam: 'edit_note',
+  passageAnalysis: 'description',
+  workbook: 'menu_book',
+  vocabulary: 'abc',
+  miniBook: 'auto_stories',
+};
+
+function nodeIcon(n: ContentNode, open: boolean): string {
+  if (n.kind === 'folder') return open ? KIND_ICON.folderOpen : KIND_ICON.folder;
+  return KIND_ICON[n.kind] ?? 'description';
+}
+
 export function Explorer() {
   const openTab = useWorkspace((s) => s.openTab);
   const setCurrentProject = useWorkspace((s) => s.setCurrentProject);
@@ -28,7 +44,7 @@ export function Explorer() {
     openTab({
       id: `c:${n.id}`,
       title: n.name,
-      icon: n.icon,
+      icon: KIND_ICON[n.kind] ?? 'description',
       kind: 'content',
       payload: { contentId: n.id, kind: n.kind },
     });
@@ -43,13 +59,16 @@ export function Explorer() {
             background: 'none',
             border: 'none',
             color: 'var(--text-secondary)',
-            fontSize: 14,
-            padding: '2px 6px',
+            padding: '4px 8px',
+            borderRadius: 999,
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 4,
           }}
           title="새 프로젝트"
           aria-label="새 프로젝트"
         >
-          ＋
+          <span className="mi size-18">add</span>
         </button>
       </div>
 
@@ -66,7 +85,7 @@ export function Explorer() {
                   className={`tree-row l1 ${currentProjectId === p.id ? 'selected' : ''}`}
                   onClick={() => { toggle(p.id); setCurrentProject(p.id); }}
                 >
-                  <span className="ico">{open ? '📂' : '📁'}</span>
+                  <span className="mi size-18 ico">{open ? 'folder_open' : 'folder'}</span>
                   <span>{p.name}</span>
                 </div>
 
@@ -102,7 +121,7 @@ function TreeNode({
         onDoubleClick={(e) => { e.stopPropagation(); onOpen(node); }}
         title={node.name}
       >
-        <span className="ico">{node.kind === 'folder' ? (isOpen ? '📂' : '📁') : node.icon}</span>
+        <span className="mi size-18 ico">{nodeIcon(node, isOpen)}</span>
         <span>{node.name}</span>
       </div>
       {node.kind === 'folder' && isOpen && node.children?.map((c) => (
